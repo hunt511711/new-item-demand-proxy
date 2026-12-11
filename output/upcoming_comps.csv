@@ -1,0 +1,151 @@
+new_item_id,new_item,rank,comp_item_id,similarity,why
+N01191,Premium kink-free heavy-duty expandable Garden Hose,1,E00956,0.872,"same subcategory; shares expandable, heavy-duty, kink-free; price 89% of new item"
+N01191,Premium kink-free heavy-duty expandable Garden Hose,2,E00967,0.508,"same subcategory; shares heavy-duty, kink-free; price 116% of new item"
+N01191,Premium kink-free heavy-duty expandable Garden Hose,3,E01056,0.502,"same subcategory; shares expandable, heavy-duty; price 117% of new item"
+N01191,Premium kink-free heavy-duty expandable Garden Hose,4,E00223,0.495,"same subcategory; shares expandable, kink-free; price 136% of new item"
+N01191,Premium kink-free heavy-duty expandable Garden Hose,5,E00104,0.403,"same subcategory; shares expandable, heavy-duty, kink-free; standard tier; price 77% of new item"
+N01192,Value gallon eggshell Interior Paint,1,E00328,0.754,"same subcategory; shares eggshell, gallon; price 127% of new item"
+N01192,Value gallon eggshell Interior Paint,2,E00387,0.64,"same subcategory; shares eggshell, gallon"
+N01192,Value gallon eggshell Interior Paint,3,E00620,0.631,"same subcategory; shares eggshell, gallon; price 111% of new item"
+N01192,Value gallon eggshell Interior Paint,4,E00961,0.467,same subcategory; shares gallon
+N01192,Value gallon eggshell Interior Paint,5,E00554,0.459,same subcategory; shares gallon
+N01193,Value bath silicone Caulk 4-pack,1,E00194,0.471,same subcategory; shares bath
+N01193,Value bath silicone Caulk 4-pack,2,E00948,0.407,same subcategory; shares bath; price 113% of new item
+N01193,Value bath silicone Caulk 4-pack,3,E00106,0.387,same subcategory; shares bath; price 118% of new item
+N01193,Value bath silicone Caulk 4-pack,4,E01064,0.364,same subcategory; shares silicone; price 133% of new item
+N01193,Value bath silicone Caulk 4-pack,5,E00326,0.361,same subcategory
+N01194,Standard energy-saver dimmable A19 Light Bulb,1,E01047,0.655,"same subcategory; shares A19, dimmable"
+N01194,Standard energy-saver dimmable A19 Light Bulb,2,E00498,0.507,"same subcategory; shares A19, dimmable; price 86% of new item"
+N01194,Standard energy-saver dimmable A19 Light Bulb,3,E00845,0.465,"same subcategory; shares A19, dimmable; price 80% of new item"
+N01194,Standard energy-saver dimmable A19 Light Bulb,4,E00382,0.462,same subcategory; shares energy-saver
+N01194,Standard energy-saver dimmable A19 Light Bulb,5,E00885,0.462,same subcategory; shares dimmable
+N01195,Value 20in box quiet Fan,1,E00031,0.825,"same subcategory; shares 20in, box, quiet; price 117% of new item"
+N01195,Value 20in box quiet Fan,2,E00825,0.69,"same subcategory; shares 20in, box, quiet; price 136% of new item"
+N01195,Value 20in box quiet Fan,3,E00119,0.609,"same subcategory; shares 20in, box; price 115% of new item"
+N01195,Value 20in box quiet Fan,4,E00933,0.606,"same subcategory; shares 20in, quiet"
+N01195,Value 20in box quiet Fan,5,E00711,0.526,"same subcategory; shares box, quiet; price 113% of new item"
+N01196,Premium concrete-safe 20lb Ice Melt,1,E00771,0.785,"same subcategory; shares 20lb, concrete-safe; price 122% of new item"
+N01196,Premium concrete-safe 20lb Ice Melt,2,E00689,0.63,"same subcategory; shares 20lb, concrete-safe; price 111% of new item"
+N01196,Premium concrete-safe 20lb Ice Melt,3,E00430,0.55,"same subcategory; shares 20lb, concrete-safe; price 80% of new item"
+N01196,Premium concrete-safe 20lb Ice Melt,4,E00446,0.53,"same subcategory; shares 20lb, concrete-safe; price 129% of new item"
+N01196,Premium concrete-safe 20lb Ice Melt,5,E00392,0.511,same subcategory; shares 20lb
+N01197,Standard concrete-safe fast-acting calcium Ice Melt,1,E00037,0.706,"same subcategory; shares calcium, concrete-safe"
+N01197,Standard concrete-safe fast-acting calcium Ice Melt,2,E00784,0.663,"same subcategory; shares concrete-safe, fast-acting"
+N01197,Standard concrete-safe fast-acting calcium Ice Melt,3,E00323,0.649,"same subcategory; shares concrete-safe, fast-acting"
+N01197,Standard concrete-safe fast-acting calcium Ice Melt,4,E00818,0.602,"same subcategory; shares calcium, fast-acting; price 87% of new item"
+N01197,Standard concrete-safe fast-acting calcium Ice Melt,5,E01054,0.588,"same subcategory; shares calcium, fast-acting; price 85% of new item"
+N01198,Value fill-valve kit Toilet Repair Part,1,E00686,0.499,same subcategory; shares kit
+N01198,Value fill-valve kit Toilet Repair Part,2,E00942,0.492,same subcategory; shares kit
+N01198,Value fill-valve kit Toilet Repair Part,3,E00259,0.474,same subcategory; shares kit
+N01198,Value fill-valve kit Toilet Repair Part,4,E00027,0.442,same subcategory; shares fill-valve
+N01198,Value fill-valve kit Toilet Repair Part,5,E00696,0.371,same subcategory; shares kit; price 122% of new item
+N01199,Premium outdoor 3-outlet Extension Cord,1,E00055,0.668,"same subcategory; shares 3-outlet, outdoor; price 71% of new item"
+N01199,Premium outdoor 3-outlet Extension Cord,2,E00981,0.582,"same subcategory; shares 3-outlet, outdoor; price 84% of new item"
+N01199,Premium outdoor 3-outlet Extension Cord,3,E00621,0.497,"same subcategory; shares 3-outlet, outdoor; price 74% of new item"
+N01199,Premium outdoor 3-outlet Extension Cord,4,E00651,0.492,"same subcategory; shares 3-outlet, outdoor; price 73% of new item"
+N01199,Premium outdoor 3-outlet Extension Cord,5,E00580,0.486,same subcategory; shares 3-outlet
+N01200,Standard kitchen single-handle touchless Faucet,1,E00110,0.632,"same subcategory; shares single-handle, touchless; price 90% of new item"
+N01200,Standard kitchen single-handle touchless Faucet,2,E00341,0.618,"same subcategory; shares kitchen, touchless; price 113% of new item"
+N01200,Standard kitchen single-handle touchless Faucet,3,E01017,0.574,"same subcategory; shares single-handle, touchless"
+N01200,Standard kitchen single-handle touchless Faucet,4,E00648,0.572,"same subcategory; shares kitchen, touchless"
+N01200,Standard kitchen single-handle touchless Faucet,5,E00316,0.518,"same subcategory; shares single-handle, touchless; price 76% of new item"
+N01201,Standard daylight LED Light Bulb,1,E00382,0.508,same subcategory; shares daylight
+N01201,Standard daylight LED Light Bulb,2,E00113,0.45,same subcategory; shares LED
+N01201,Standard daylight LED Light Bulb,3,E00553,0.361,same subcategory
+N01201,Standard daylight LED Light Bulb,4,E00885,0.356,same subcategory
+N01201,Standard daylight LED Light Bulb,5,E00096,0.343,same subcategory
+N01202,Value blade-included compact cordless Saw,1,E00258,0.657,"same subcategory; shares compact, cordless"
+N01202,Value blade-included compact cordless Saw,2,E00613,0.596,"same subcategory; shares blade-included, cordless"
+N01202,Value blade-included compact cordless Saw,3,E00837,0.486,"same subcategory; shares blade-included, compact; price 72% of new item"
+N01202,Value blade-included compact cordless Saw,4,E00633,0.478,"same subcategory; shares blade-included, compact; price 82% of new item"
+N01202,Value blade-included compact cordless Saw,5,E00034,0.471,"same subcategory; shares blade-included, compact; price 124% of new item"
+N01203,Standard weed-and-feed 5000sqft Fertilizer,1,E00795,0.678,"same subcategory; shares 5000sqft, weed-and-feed"
+N01203,Standard weed-and-feed 5000sqft Fertilizer,2,E00158,0.659,"same subcategory; shares 5000sqft, weed-and-feed"
+N01203,Standard weed-and-feed 5000sqft Fertilizer,3,E00575,0.614,"same subcategory; shares 5000sqft, weed-and-feed; price 114% of new item"
+N01203,Standard weed-and-feed 5000sqft Fertilizer,4,E00175,0.512,same subcategory; shares 5000sqft
+N01203,Standard weed-and-feed 5000sqft Fertilizer,5,E00390,0.496,same subcategory; shares 5000sqft
+N01204,Value energy-saver LED Light Bulb 8-pack,1,E00139,0.941,"same subcategory; shares LED, energy-saver"
+N01204,Value energy-saver LED Light Bulb 8-pack,2,E00188,0.619,"same subcategory; shares LED, energy-saver; price 113% of new item"
+N01204,Value energy-saver LED Light Bulb 8-pack,3,E00923,0.61,"same subcategory; shares LED, energy-saver; price 87% of new item"
+N01204,Value energy-saver LED Light Bulb 8-pack,4,E00700,0.447,same subcategory; shares energy-saver
+N01204,Value energy-saver LED Light Bulb 8-pack,5,E00838,0.413,same subcategory; shares energy-saver; price 120% of new item
+N01205,Premium angled trim no-shed Paint Brush,1,E00162,0.589,"same subcategory; shares angled, trim; price 85% of new item"
+N01205,Premium angled trim no-shed Paint Brush,2,E01087,0.534,"same subcategory; shares angled, no-shed; price 90% of new item"
+N01205,Premium angled trim no-shed Paint Brush,3,E00953,0.444,same subcategory; shares trim
+N01205,Premium angled trim no-shed Paint Brush,4,E00505,0.414,same subcategory; shares angled
+N01205,Premium angled trim no-shed Paint Brush,5,E00405,0.412,same subcategory; shares trim
+N01206,Value low-VOC eggshell one-coat Interior Paint,1,E00479,0.57,"same subcategory; shares eggshell, low-VOC"
+N01206,Value low-VOC eggshell one-coat Interior Paint,2,E00893,0.51,"same subcategory; shares eggshell, one-coat; price 86% of new item"
+N01206,Value low-VOC eggshell one-coat Interior Paint,3,E00059,0.476,"same subcategory; shares eggshell, low-VOC; price 122% of new item"
+N01206,Value low-VOC eggshell one-coat Interior Paint,4,E00364,0.474,"same subcategory; shares eggshell, one-coat; price 141% of new item"
+N01206,Value low-VOC eggshell one-coat Interior Paint,5,E00400,0.472,same subcategory; shares eggshell
+N01207,Premium LED-light brushless Drill,1,E00491,0.493,same subcategory; shares brushless
+N01207,Premium LED-light brushless Drill,2,E00246,0.482,same subcategory; shares brushless
+N01207,Premium LED-light brushless Drill,3,E01049,0.411,same subcategory; shares brushless; price 112% of new item
+N01207,Premium LED-light brushless Drill,4,E01003,0.368,same subcategory
+N01207,Premium LED-light brushless Drill,5,E00560,0.364,same subcategory
+N01208,Standard synthetic 2in Paint Brush 3-pack,1,E00936,0.613,"same subcategory; shares 2in, synthetic; price 88% of new item"
+N01208,Standard synthetic 2in Paint Brush 3-pack,2,E00965,0.598,"same subcategory; shares 2in, synthetic; price 116% of new item"
+N01208,Standard synthetic 2in Paint Brush 3-pack,3,E00440,0.49,same subcategory; shares 2in
+N01208,Standard synthetic 2in Paint Brush 3-pack,4,E00664,0.459,same subcategory; shares synthetic
+N01208,Standard synthetic 2in Paint Brush 3-pack,5,E00861,0.417,same subcategory; shares 2in; price 84% of new item
+N01209,Standard 60W energy-saver Light Bulb 4-pack,1,E00492,0.443,same subcategory; shares energy-saver
+N01209,Standard 60W energy-saver Light Bulb 4-pack,2,E01027,0.423,same subcategory; shares energy-saver
+N01209,Standard 60W energy-saver Light Bulb 4-pack,3,E00576,0.308,same subcategory; price 86% of new item
+N01209,Standard 60W energy-saver Light Bulb 4-pack,4,E00841,0.284,same subcategory; shares 60W; price 153% of new item
+N01209,Standard 60W energy-saver Light Bulb 4-pack,5,E00189,0.268,same subcategory; price 130% of new item
+N01210,Standard no-shed synthetic 2in Paint Brush 3-pack,1,E00965,0.928,"same subcategory; shares 2in, no-shed, synthetic"
+N01210,Standard no-shed synthetic 2in Paint Brush 3-pack,2,E00664,0.457,"same subcategory; shares no-shed, synthetic; price 79% of new item"
+N01210,Standard no-shed synthetic 2in Paint Brush 3-pack,3,E00126,0.448,"same subcategory; shares no-shed, synthetic; price 68% of new item"
+N01210,Standard no-shed synthetic 2in Paint Brush 3-pack,4,E00936,0.402,"same subcategory; shares 2in, synthetic; price 71% of new item"
+N01210,Standard no-shed synthetic 2in Paint Brush 3-pack,5,E00440,0.384,same subcategory; shares 2in; price 84% of new item
+N01211,Standard lighted outdoor Extension Cord,1,E00065,0.897,"same subcategory; shares lighted, outdoor"
+N01211,Standard lighted outdoor Extension Cord,2,E00790,0.63,"same subcategory; shares lighted, outdoor; price 111% of new item"
+N01211,Standard lighted outdoor Extension Cord,3,E00242,0.523,"same subcategory; shares lighted, outdoor; price 130% of new item"
+N01211,Standard lighted outdoor Extension Cord,4,E00888,0.476,"same subcategory; shares lighted, outdoor; value tier; price 89% of new item"
+N01211,Standard lighted outdoor Extension Cord,5,E00131,0.469,same subcategory; shares lighted
+N01212,Value cordless circular Saw,1,E00221,0.883,"same subcategory; shares circular, cordless; price 111% of new item"
+N01212,Value cordless circular Saw,2,E00970,0.681,"same subcategory; shares circular, cordless"
+N01212,Value cordless circular Saw,3,E00974,0.511,same subcategory; shares circular
+N01212,Value cordless circular Saw,4,E00694,0.482,same subcategory; shares circular
+N01212,Value cordless circular Saw,5,E00877,0.454,"same subcategory; shares circular, cordless; standard tier; price 117% of new item"
+N01213,Standard 3-way smart white Light Switch 10-pack,1,E00511,0.598,"same subcategory; shares 3-way, smart; price 116% of new item"
+N01213,Standard 3-way smart white Light Switch 10-pack,2,E00260,0.593,"same subcategory; shares 3-way, smart"
+N01213,Standard 3-way smart white Light Switch 10-pack,3,E00115,0.55,"same subcategory; shares smart, white"
+N01213,Standard 3-way smart white Light Switch 10-pack,4,E01015,0.54,"same subcategory; shares 3-way, smart; price 79% of new item"
+N01213,Standard 3-way smart white Light Switch 10-pack,5,E00550,0.527,"same subcategory; shares 3-way, smart; price 89% of new item"
+N01214,Premium 20lb calcium concrete-safe Ice Melt,1,E00689,0.849,"same subcategory; shares 20lb, calcium, concrete-safe; price 115% of new item"
+N01214,Premium 20lb calcium concrete-safe Ice Melt,2,E00430,0.795,"same subcategory; shares 20lb, calcium, concrete-safe; price 83% of new item"
+N01214,Premium 20lb calcium concrete-safe Ice Melt,3,E00278,0.686,"same subcategory; shares calcium, concrete-safe"
+N01214,Premium 20lb calcium concrete-safe Ice Melt,4,E00771,0.543,"same subcategory; shares 20lb, concrete-safe; price 126% of new item"
+N01214,Premium 20lb calcium concrete-safe Ice Melt,5,E00969,0.523,"same subcategory; shares calcium, concrete-safe; price 130% of new item"
+N01215,Standard loppers titanium bypass Pruner,1,E00275,0.917,"same subcategory; shares bypass, loppers, titanium"
+N01215,Standard loppers titanium bypass Pruner,2,E00291,0.833,"same subcategory; shares bypass, loppers, titanium; price 116% of new item"
+N01215,Standard loppers titanium bypass Pruner,3,E00592,0.83,"same subcategory; shares bypass, loppers, titanium; price 117% of new item"
+N01215,Standard loppers titanium bypass Pruner,4,E00628,0.707,"same subcategory; shares bypass, loppers, titanium; price 134% of new item"
+N01215,Standard loppers titanium bypass Pruner,5,E01018,0.683,"same subcategory; shares bypass, loppers"
+N01216,Premium pull-down chrome Faucet,1,E01038,0.553,"same subcategory; shares chrome, pull-down; price 124% of new item"
+N01216,Premium pull-down chrome Faucet,2,E00269,0.458,same subcategory; shares pull-down
+N01216,Premium pull-down chrome Faucet,3,E00386,0.419,same subcategory; shares chrome
+N01216,Premium pull-down chrome Faucet,4,E00676,0.403,same subcategory; shares chrome; price 122% of new item
+N01216,Premium pull-down chrome Faucet,5,E00943,0.401,same subcategory; shares pull-down; price 115% of new item
+N01217,Standard fuel-gauge charger 4Ah Battery,1,E01037,0.948,"same subcategory; shares 4Ah, charger, fuel-gauge"
+N01217,Standard fuel-gauge charger 4Ah Battery,2,E00444,0.945,"same subcategory; shares 4Ah, charger, fuel-gauge"
+N01217,Standard fuel-gauge charger 4Ah Battery,3,E00021,0.734,"same subcategory; shares 4Ah, charger, fuel-gauge; price 77% of new item"
+N01217,Standard fuel-gauge charger 4Ah Battery,4,E00991,0.666,"same subcategory; shares 4Ah, charger"
+N01217,Standard fuel-gauge charger 4Ah Battery,5,E00932,0.574,"same subcategory; shares charger, fuel-gauge"
+N01218,Premium dimmer white Light Switch 10-pack,1,E00245,0.785,"same subcategory; shares dimmer, white; price 82% of new item"
+N01218,Premium dimmer white Light Switch 10-pack,2,E00960,0.472,same subcategory; shares white
+N01218,Premium dimmer white Light Switch 10-pack,3,E00052,0.471,same subcategory; shares dimmer
+N01218,Premium dimmer white Light Switch 10-pack,4,E00589,0.463,same subcategory; shares dimmer
+N01218,Premium dimmer white Light Switch 10-pack,5,E00173,0.453,same subcategory; shares dimmer
+N01219,Standard poly pusher 24in Snow Shovel,1,E00385,0.738,"same subcategory; shares 24in, poly, pusher; price 129% of new item"
+N01219,Standard poly pusher 24in Snow Shovel,2,E00024,0.677,"same subcategory; shares 24in, poly, pusher; price 138% of new item"
+N01219,Standard poly pusher 24in Snow Shovel,3,E00548,0.602,"same subcategory; shares 24in, poly; price 116% of new item"
+N01219,Standard poly pusher 24in Snow Shovel,4,E00531,0.574,"same subcategory; shares poly, pusher"
+N01219,Standard poly pusher 24in Snow Shovel,5,E00212,0.557,"same subcategory; shares 24in, poly"
+N01220,Standard dimmable daylight Light Bulb 8-pack,1,E00868,0.456,same subcategory; shares daylight
+N01220,Standard dimmable daylight Light Bulb 8-pack,2,E00189,0.426,"same subcategory; shares daylight, dimmable; price 78% of new item; 4-pack"
+N01220,Standard dimmable daylight Light Bulb 8-pack,3,E00252,0.426,same subcategory; shares dimmable; price 117% of new item
+N01220,Standard dimmable daylight Light Bulb 8-pack,4,E00955,0.406,same subcategory; shares dimmable; price 114% of new item
+N01220,Standard dimmable daylight Light Bulb 8-pack,5,E00587,0.379,same subcategory; shares dimmable; price 120% of new item
